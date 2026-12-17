@@ -59,7 +59,7 @@ export default function HomePage() {
                     size="lg"
                   >
                     <span className="relative z-10 font-bold text-md">
-                      Start Tracking
+                      Open Dashboard
                     </span>
                     <div className="-z-0 absolute inset-0 bg-gradient-to-r from-primary/0 via-primary/10 to-primary/0 opacity-0 transition-opacity group-hover:opacity-100" />
                   </Button>

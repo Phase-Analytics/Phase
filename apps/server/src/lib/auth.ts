@@ -89,13 +89,15 @@ if (process.env.POLAR_ACCESS_TOKEN) {
 
 const socialProviders: Record<
   string,
-  { clientId: string; clientSecret: string }
+  { clientId: string; clientSecret: string; disableSignUp: boolean }
 > = {};
 
 if (process.env.GITHUB_CLIENT_ID && process.env.GITHUB_CLIENT_SECRET) {
   socialProviders.github = {
     clientId: process.env.GITHUB_CLIENT_ID,
     clientSecret: process.env.GITHUB_CLIENT_SECRET,
+    // Phase is moving to invisit: existing accounts sign in, no new ones.
+    disableSignUp: true,
   };
 } else {
   console.warn(
@@ -116,7 +118,7 @@ export const auth = betterAuth({
   plugins,
   socialProviders,
   emailAndPassword: {
-    disableSignUp: false,
+    disableSignUp: true,
     enabled: true,
     async sendResetPassword({ user: userAccount, url }) {
       try {

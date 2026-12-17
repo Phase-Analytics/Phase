@@ -90,7 +90,7 @@ export function Header() {
           ))}
           <Link href="/dashboard">
             <Button className="cursor-pointer transition-opacity hover:opacity-100! group-hover:opacity-50">
-              GET STARTED
+              LOG IN
             </Button>
           </Link>
         </div>
@@ -129,7 +129,7 @@ export function Header() {
                 </a>
               ))}
               <Link href="/dashboard" onClick={() => setOpen(false)}>
-                <Button className="w-full cursor-pointer">GET STARTED</Button>
+                <Button className="w-full cursor-pointer">LOG IN</Button>
               </Link>
             </div>
           </motion.div>
