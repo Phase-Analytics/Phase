@@ -28,10 +28,10 @@ const colors = {
 async function loadFonts() {
   const [monoResponse, sansResponse] = await Promise.all([
     fetch(
-      'https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-400-normal.ttf'
+      'https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@5.3.1/latin-400-normal.ttf'
     ),
     fetch(
-      'https://cdn.jsdelivr.net/fontsource/fonts/geist-sans@latest/latin-400-normal.ttf'
+      'https://cdn.jsdelivr.net/fontsource/fonts/geist-sans@5.2.5/latin-400-normal.ttf'
     ),
   ]);
   return {
